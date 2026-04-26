@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Language Translator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Language Translator</h2>
+
+        <textarea id="inputText" placeholder="Enter text"></textarea>
+
+        <div class="dropdowns">
+            <select id="sourceLang">
+                <option value="en">English</option>
+                <option value="hi">Hindi</option>
+                <option value="te">Telugu</option>
+            </select>
+
+            <select id="targetLang">
+                <option value="hi">Hindi</option>
+                <option value="en">English</option>
+                <option value="te">Telugu</option>
+            </select>
+        </div>
+
+        <button onclick="translateText()">Translate</button>
+        <button onclick="copyText()">Copy</button>
+
+        <textarea id="outputText" placeholder="Translated text" readonly></textarea>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
